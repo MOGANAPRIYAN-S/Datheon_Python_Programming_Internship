@@ -1,0 +1,10 @@
+{
+    "hello": "Hello! Welcome to our assistant.",
+    "hi": "Hi! How can I help you?",
+    "name": "I am Python Assistant.",
+    "hours": "Our working hours are 9 AM to 6 PM.",
+    "services": "We provide software development and technical support.",
+    "contact": "You can contact us through email.",
+    "help": "You can ask me about our name, hours, services and contact details.",
+    "thanks": "You're welcome! Have a great day."
+}
